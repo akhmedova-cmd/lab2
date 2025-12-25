@@ -1,0 +1,10 @@
+items = []
+for _ in range(4):
+    line = input()
+    if '-' in line:
+        line = line.replace('-', '=', 1)
+parts = line.split('=', 1)
+name = parts[0].strip()
+weight = int(parts[1].strip()
+items.append([name, weight])
+print(items)
